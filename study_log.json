@@ -1,0 +1,27 @@
+[
+  {
+    "advice": "If your hair is thinning, try dying your hair a similar tone to your scalp.",
+    "matched_topic": "Python OOP & APIs",
+    "confidence_percent": 39.65
+  },
+  {
+    "advice": "Never run with scissors.",
+    "matched_topic": "Python OOP & APIs",
+    "confidence_percent": 48.93
+  },
+  {
+    "advice": "If you don't like the opinion you've been given, get another one.",
+    "matched_topic": "Python OOP & APIs",
+    "confidence_percent": 49.25
+  },
+  {
+    "advice": "As things get closer to the light, the shadows get darker.",
+    "matched_topic": "Git & Command Line",
+    "confidence_percent": 47.26
+  },
+  {
+    "advice": "Keep coding every day! Small steps lead to big results.",
+    "matched_topic": "Vectors & Cosine Similarity",
+    "confidence_percent": 41.75
+  }
+]
